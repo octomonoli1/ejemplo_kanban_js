@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    height: 100vh;
+}
+
+.contenedor {
+    display: flex;
+    height: 100%;
+}
+
+.columna {
+    flex: 1;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+}
+
+.todo {
+    background-color: #f2f2f2;
+}
+
+.doing {
+    background-color: #e0e0e0;
+}
+
+.done {
+    background-color: #cccccc;
+}
+
+#btn-add {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 32px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+#btn-add:hover {
+  background-color: #0056b3;
+}
+
+.task {
+  background-color: #e7d863;
+  padding: 10px 12px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #333;
+}
